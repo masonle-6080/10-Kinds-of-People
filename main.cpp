@@ -1,5 +1,8 @@
 #include <iostream>
 #include <vector>
+#include <fstream>
+#include <string>
+std::ofstream outFile("output.txt");
 
 
 // ----------------------------------------------------------------------------------------------------
@@ -21,11 +24,8 @@ void getMap(int rows, int cols, std::vector<std::vector<int>> &map) {
             } else {
                 map[i][j] = 1;
             }
-            std::cout << "ch: " << ch <<std::endl;
-            std::cout << "map: " << map[i][j];
         }
     }
-    std::cout << std::endl;
 }
 
 
@@ -56,9 +56,7 @@ void getAdjList(int rows, int cols, std::vector<std::vector<int>> &map, std::vec
         // cols \/
         for(int j = startingJ; j < cols; j+=2){
             
-            std::cout << i << j;
             int current = map[i][j]; // current node
-            std::cout << "CURRENT: " << current  << "|TROMATO" << map[0][0] << map[0][1] << map[0][2] << map[0][3];
 
             //NOTE: CORNERS DONT ALWAYS NEED TO BE RAN(EX TOP RIGHT WHEN NUMBER OF COLS IS ODD AND START AT COL 0 BUT DOESNT RLLY MATTER)
 
@@ -67,10 +65,8 @@ void getAdjList(int rows, int cols, std::vector<std::vector<int>> &map, std::vec
                 // top left
                 if(i == 0 && j == 0){
                     // right
-                    std::cout << "idfasgh";
-                    std::cout << "map[i][j+1]: " << map[i][j+1] << "current: " << current;
+                    
                     if(map[i][j+1] == current){
-                        std::cout << "top left: " << j + i*cols << ", " << j + 1 + i*cols << std::endl;
                         addToAdjList(j + i*cols, j + 1 + i*cols, adjList);
                     }
                 }
@@ -248,11 +244,12 @@ void getAdjList(int rows, int cols, std::vector<std::vector<int>> &map, std::vec
 
 void printAdjList(std::vector<std::vector<int>> adjList){
     for(int i = 0; i < adjList.size(); i++){
-        std::cout << i << ": ";
+        outFile << i << ": ";
         for(int j = 0; j < adjList[i].size(); j++){
-            std::cout << adjList[i][j] << ", ";
+
+            outFile << adjList[i][j] << ", ";
         }
-        std::cout << std::endl;
+        outFile << std::endl;
     }
 }
 
@@ -281,7 +278,7 @@ bool checkLocs(std::vector<int> &paths, int &rows, int &cols){
 
 
 // ----------------------------------------------------------------------------------------------------
-// SCC (more like cc, bc if connected w it then it connected w u -- was gonna do Kosarajus but dont think that I need to)
+// SCC (more like cc, bc if connected w it then it connected w u -- was gonna do Kosarajus but dont think that I need to) MORE: REDO WITH IT AS A NODE MAKES SEARCH QUICKER SO DONT HAVE GO THROUGH ALL
 // ----------------------------------------------------------------------------------------------------
 
 /*
@@ -296,39 +293,57 @@ std::vector<std::vector<int>> reverseG(int rows, int cols, std::vector<std::vect
 
 }*/
 
+// LATEST ISSUE: SOMETHING IS WRONG THE VISITED SAME NODE APPEARING MULTIPLED TIMES IN THE SAME SCC (including itself)
+// SOME HOW SOME NODES HAVE A LOT OF NEIGHBORS
 void exploreAndUpdate(int i, std::vector<std::vector<int>> adjList, std::vector<int> &neighbors, std::vector<std::vector<int>> &sccs, std::vector<bool> &visited, int sccNumber){
-    visited[i] = true;
-    // neighbor number is not correct
-    for(int i = 0; i < neighbors.size(); i++){
-        std::cout << " neighbors[i]" << neighbors[i]<< std::endl;
-        sccs[sccNumber].push_back(neighbors[i]); //SEG FAULT
-        if(visited[neighbors[i]] == false){
-            exploreAndUpdate(neighbors[i], adjList, adjList[neighbors[i]], sccs, visited, sccNumber);
+    outFile << "\n current node" << i << "\n";
+
+    visited[i] = true; 
+    outFile << "ALL NEIGHBORS: ";
+    for(int j = 0; j < neighbors.size(); j++){
+        if(visited[neighbors[j]] == true){
+            outFile << "|" <<neighbors[j] << "|, ";
+
+        } else {
+        outFile << neighbors[j] << ", ";
+        }
+    }
+    outFile << std::endl;
+    // neighbor number is not correct ()
+    for(int j = 0; j < neighbors.size(); j++){
+        if(visited[neighbors[j]] == false){
+            outFile << " neighbors[i]" << neighbors[j]<< std::endl;
+            sccs.back().push_back(neighbors[j]); 
+            
+            exploreAndUpdate(neighbors[j], adjList, adjList[neighbors[j]], sccs, visited, sccNumber);
         }
     }
 }
 
 std::vector<std::vector<int>> sccs(int rows, int cols, std::vector<std::vector<int>> &adjList){
-    std::cout<<"START OF SCCS-------------------------------------------------------------------------------------------------------------------------------------------- \n";
+    outFile<<"START OF SCCS-------------------------------------------------------------------------------------------------------------------------------------------- \n";
     std::vector<bool> visited(rows*cols, false);
-    std::vector<std::vector<int>> sccs(rows*cols);
+    std::vector<std::vector<int>> sccs;
     int sccNumber = -1;
     for(int i = 0; i < visited.size(); i++){
-        std::cout<<std::endl;
+        outFile<<std::endl;
         if(!visited[i]) {
-            std::cout << "current node" << i;
             sccNumber++;
-            std::cout << " current sccNumber" << sccNumber;
-
+            sccs.push_back({i});
+            outFile << " current sccNumber" << sccNumber;
+            
             exploreAndUpdate(i, adjList,adjList[i], sccs, visited, sccNumber);
         }
     }
-    std::cout<<"--------------------------------------------------------------------------------------------------------------------------------------------";
+    outFile<<"-------------------------------------------------------------------------------------------------------------------------------------------- \n";
     return sccs;
 }
 
 
+
 int main() {
+
+
     // get the rows and cols
     int rows, cols;
     std::cin >> rows >> cols;
@@ -343,7 +358,7 @@ int main() {
     std::vector<std::vector<int>> adjList(rows * cols);
     getAdjList(rows, cols, map, adjList);
     
-    std::cout << std::endl;
+    outFile << std::endl;
     printAdjList(adjList);
 
     
@@ -362,14 +377,16 @@ int main() {
         std::cerr << "invalid inputs";
         std::exit(1);
     } else {
-        std::cout << "valid locs";
+        outFile << "valid locs";
     }
 
     std::vector<std::vector<int>> sccsList;
     sccsList = sccs(rows, cols, adjList); // cuasing seg fault
 
     printAdjList(sccsList);
+
     
+
 
     return 0;
 }

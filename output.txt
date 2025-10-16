@@ -1,0 +1,1203 @@
+
+0: 20, 1, 
+1: 0, 2, 21, 
+2: 1, 3, 
+3: 2, 4, 
+4: 3, 5, 
+5: 4, 6, 
+6: 5, 7, 
+7: 6, 8, 
+8: 7, 9, 
+9: 8, 10, 
+10: 9, 11, 
+11: 10, 12, 
+12: 11, 13, 
+13: 12, 14, 
+14: 13, 15, 
+15: 14, 16, 
+16: 15, 17, 
+17: 16, 18, 37, 
+18: 17, 19, 
+19: 18, 39, 
+20: 0, 21, 40, 
+21: 1, 41, 20, 
+22: 23, 
+23: 22, 24, 
+24: 23, 25, 
+25: 24, 26, 
+26: 25, 27, 
+27: 26, 28, 
+28: 27, 29, 
+29: 28, 30, 
+30: 29, 31, 
+31: 30, 32, 
+32: 31, 33, 
+33: 32, 34, 
+34: 33, 35, 
+35: 34, 36, 
+36: 35, 56, 
+37: 17, 
+38: 58, 
+39: 19, 
+40: 60, 20, 41, 
+41: 21, 40, 42, 61, 
+42: 62, 41, 43, 
+43: 42, 44, 63, 
+44: 64, 43, 45, 
+45: 44, 46, 65, 
+46: 66, 45, 47, 
+47: 46, 48, 67, 
+48: 68, 47, 49, 
+49: 48, 50, 69, 
+50: 70, 49, 51, 
+51: 50, 52, 71, 
+52: 72, 51, 53, 
+53: 52, 54, 73, 
+54: 74, 53, 55, 
+55: 54, 75, 
+56: 36, 76, 57, 
+57: 56, 58, 77, 
+58: 38, 78, 57, 59, 
+59: 58, 79, 
+60: 40, 61, 80, 
+61: 41, 81, 60, 62, 
+62: 42, 61, 63, 
+63: 43, 62, 64, 
+64: 44, 63, 65, 
+65: 45, 64, 66, 
+66: 46, 65, 67, 
+67: 47, 66, 68, 
+68: 48, 67, 69, 
+69: 49, 68, 70, 
+70: 50, 69, 71, 
+71: 51, 70, 72, 
+72: 52, 71, 73, 
+73: 53, 72, 74, 
+74: 54, 73, 75, 
+75: 55, 74, 
+76: 56, 77, 96, 
+77: 57, 76, 78, 
+78: 58, 77, 79, 
+79: 59, 78, 
+80: 60, 81, 
+81: 61, 80, 
+82: 102, 83, 
+83: 82, 84, 
+84: 83, 85, 
+85: 84, 86, 
+86: 85, 87, 
+87: 86, 88, 
+88: 87, 89, 
+89: 88, 90, 
+90: 89, 91, 
+91: 90, 92, 
+92: 91, 93, 
+93: 92, 94, 
+94: 93, 95, 
+95: 94, 96, 
+96: 76, 95, 
+97: 98, 117, 
+98: 118, 97, 99, 
+99: 98, 119, 
+100: 101, 120, 
+101: 121, 100, 102, 
+102: 82, 101, 
+103: 123, 104, 
+104: 103, 105, 124, 
+105: 125, 104, 106, 
+106: 105, 107, 126, 
+107: 127, 106, 108, 
+108: 107, 109, 128, 
+109: 129, 108, 110, 
+110: 109, 111, 130, 
+111: 131, 110, 112, 
+112: 111, 113, 132, 
+113: 133, 112, 114, 
+114: 113, 115, 134, 
+115: 135, 114, 116, 
+116: 115, 117, 136, 
+117: 97, 137, 116, 118, 
+118: 98, 117, 119, 138, 
+119: 99, 118, 139, 
+120: 100, 121, 
+121: 101, 120, 141, 
+122: 123, 
+123: 103, 122, 124, 
+124: 104, 123, 125, 
+125: 105, 124, 126, 
+126: 106, 125, 127, 
+127: 107, 126, 128, 
+128: 108, 127, 129, 
+129: 109, 128, 130, 
+130: 110, 129, 131, 
+131: 111, 130, 132, 
+132: 112, 131, 133, 
+133: 113, 132, 134, 
+134: 114, 133, 135, 
+135: 115, 134, 136, 
+136: 116, 156, 135, 137, 
+137: 117, 136, 138, 157, 
+138: 118, 158, 137, 139, 
+139: 119, 138, 159, 
+140: 160, 
+141: 121, 142, 
+142: 141, 143, 
+143: 142, 144, 
+144: 143, 145, 
+145: 144, 146, 
+146: 145, 147, 
+147: 146, 148, 
+148: 147, 149, 
+149: 148, 150, 
+150: 149, 151, 
+151: 150, 152, 
+152: 151, 153, 
+153: 152, 154, 
+154: 153, 155, 
+155: 154, 
+156: 136, 157, 176, 
+157: 137, 177, 156, 158, 
+158: 138, 157, 159, 178, 
+159: 139, 158, 179, 
+160: 180, 140, 161, 
+161: 160, 162, 181, 
+162: 182, 161, 163, 
+163: 162, 164, 183, 
+164: 184, 163, 165, 
+165: 164, 166, 185, 
+166: 186, 165, 167, 
+167: 166, 168, 187, 
+168: 188, 167, 169, 
+169: 168, 170, 189, 
+170: 190, 169, 171, 
+171: 170, 172, 191, 
+172: 192, 171, 173, 
+173: 172, 174, 193, 
+174: 194, 173, 175, 
+175: 174, 176, 195, 
+176: 156, 196, 175, 177, 
+177: 157, 176, 178, 197, 
+178: 158, 198, 177, 179, 
+179: 159, 178, 199, 
+180: 160, 181, 
+181: 161, 180, 182, 
+182: 162, 181, 183, 
+183: 163, 182, 184, 
+184: 164, 183, 185, 
+185: 165, 184, 186, 
+186: 166, 185, 187, 
+187: 167, 186, 188, 
+188: 168, 187, 189, 
+189: 169, 188, 190, 
+190: 170, 189, 191, 
+191: 171, 190, 192, 
+192: 172, 191, 193, 
+193: 173, 192, 194, 
+194: 174, 193, 195, 
+195: 175, 194, 196, 
+196: 176, 195, 197, 
+197: 177, 196, 198, 
+198: 178, 197, 199, 
+199: 179, 198, 
+valid locsSTART OF SCCS-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+ current sccNumber0
+ current node0
+ALL NEIGHBORS: 20, 1, 
+ neighbors[i]20
+
+ current node20
+ALL NEIGHBORS: |0|, 21, 40, 
+ neighbors[i]21
+
+ current node21
+ALL NEIGHBORS: 1, 41, |20|, 
+ neighbors[i]1
+
+ current node1
+ALL NEIGHBORS: |0|, 2, |21|, 
+ neighbors[i]2
+
+ current node2
+ALL NEIGHBORS: |1|, 3, 
+ neighbors[i]3
+
+ current node3
+ALL NEIGHBORS: |2|, 4, 
+ neighbors[i]4
+
+ current node4
+ALL NEIGHBORS: |3|, 5, 
+ neighbors[i]5
+
+ current node5
+ALL NEIGHBORS: |4|, 6, 
+ neighbors[i]6
+
+ current node6
+ALL NEIGHBORS: |5|, 7, 
+ neighbors[i]7
+
+ current node7
+ALL NEIGHBORS: |6|, 8, 
+ neighbors[i]8
+
+ current node8
+ALL NEIGHBORS: |7|, 9, 
+ neighbors[i]9
+
+ current node9
+ALL NEIGHBORS: |8|, 10, 
+ neighbors[i]10
+
+ current node10
+ALL NEIGHBORS: |9|, 11, 
+ neighbors[i]11
+
+ current node11
+ALL NEIGHBORS: |10|, 12, 
+ neighbors[i]12
+
+ current node12
+ALL NEIGHBORS: |11|, 13, 
+ neighbors[i]13
+
+ current node13
+ALL NEIGHBORS: |12|, 14, 
+ neighbors[i]14
+
+ current node14
+ALL NEIGHBORS: |13|, 15, 
+ neighbors[i]15
+
+ current node15
+ALL NEIGHBORS: |14|, 16, 
+ neighbors[i]16
+
+ current node16
+ALL NEIGHBORS: |15|, 17, 
+ neighbors[i]17
+
+ current node17
+ALL NEIGHBORS: |16|, 18, 37, 
+ neighbors[i]18
+
+ current node18
+ALL NEIGHBORS: |17|, 19, 
+ neighbors[i]19
+
+ current node19
+ALL NEIGHBORS: |18|, 39, 
+ neighbors[i]39
+
+ current node39
+ALL NEIGHBORS: |19|, 
+ neighbors[i]37
+
+ current node37
+ALL NEIGHBORS: |17|, 
+ neighbors[i]41
+
+ current node41
+ALL NEIGHBORS: |21|, 40, 42, 61, 
+ neighbors[i]40
+
+ current node40
+ALL NEIGHBORS: 60, |20|, |41|, 
+ neighbors[i]60
+
+ current node60
+ALL NEIGHBORS: |40|, 61, 80, 
+ neighbors[i]61
+
+ current node61
+ALL NEIGHBORS: |41|, 81, |60|, 62, 
+ neighbors[i]81
+
+ current node81
+ALL NEIGHBORS: |61|, 80, 
+ neighbors[i]80
+
+ current node80
+ALL NEIGHBORS: |60|, |81|, 
+ neighbors[i]62
+
+ current node62
+ALL NEIGHBORS: 42, |61|, 63, 
+ neighbors[i]42
+
+ current node42
+ALL NEIGHBORS: |62|, |41|, 43, 
+ neighbors[i]43
+
+ current node43
+ALL NEIGHBORS: |42|, 44, 63, 
+ neighbors[i]44
+
+ current node44
+ALL NEIGHBORS: 64, |43|, 45, 
+ neighbors[i]64
+
+ current node64
+ALL NEIGHBORS: |44|, 63, 65, 
+ neighbors[i]63
+
+ current node63
+ALL NEIGHBORS: |43|, |62|, |64|, 
+ neighbors[i]65
+
+ current node65
+ALL NEIGHBORS: 45, |64|, 66, 
+ neighbors[i]45
+
+ current node45
+ALL NEIGHBORS: |44|, 46, |65|, 
+ neighbors[i]46
+
+ current node46
+ALL NEIGHBORS: 66, |45|, 47, 
+ neighbors[i]66
+
+ current node66
+ALL NEIGHBORS: |46|, |65|, 67, 
+ neighbors[i]67
+
+ current node67
+ALL NEIGHBORS: 47, |66|, 68, 
+ neighbors[i]47
+
+ current node47
+ALL NEIGHBORS: |46|, 48, |67|, 
+ neighbors[i]48
+
+ current node48
+ALL NEIGHBORS: 68, |47|, 49, 
+ neighbors[i]68
+
+ current node68
+ALL NEIGHBORS: |48|, |67|, 69, 
+ neighbors[i]69
+
+ current node69
+ALL NEIGHBORS: 49, |68|, 70, 
+ neighbors[i]49
+
+ current node49
+ALL NEIGHBORS: |48|, 50, |69|, 
+ neighbors[i]50
+
+ current node50
+ALL NEIGHBORS: 70, |49|, 51, 
+ neighbors[i]70
+
+ current node70
+ALL NEIGHBORS: |50|, |69|, 71, 
+ neighbors[i]71
+
+ current node71
+ALL NEIGHBORS: 51, |70|, 72, 
+ neighbors[i]51
+
+ current node51
+ALL NEIGHBORS: |50|, 52, |71|, 
+ neighbors[i]52
+
+ current node52
+ALL NEIGHBORS: 72, |51|, 53, 
+ neighbors[i]72
+
+ current node72
+ALL NEIGHBORS: |52|, |71|, 73, 
+ neighbors[i]73
+
+ current node73
+ALL NEIGHBORS: 53, |72|, 74, 
+ neighbors[i]53
+
+ current node53
+ALL NEIGHBORS: |52|, 54, |73|, 
+ neighbors[i]54
+
+ current node54
+ALL NEIGHBORS: 74, |53|, 55, 
+ neighbors[i]74
+
+ current node74
+ALL NEIGHBORS: |54|, |73|, 75, 
+ neighbors[i]75
+
+ current node75
+ALL NEIGHBORS: 55, |74|, 
+ neighbors[i]55
+
+ current node55
+ALL NEIGHBORS: |54|, |75|, 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ current sccNumber1
+ current node22
+ALL NEIGHBORS: 23, 
+ neighbors[i]23
+
+ current node23
+ALL NEIGHBORS: |22|, 24, 
+ neighbors[i]24
+
+ current node24
+ALL NEIGHBORS: |23|, 25, 
+ neighbors[i]25
+
+ current node25
+ALL NEIGHBORS: |24|, 26, 
+ neighbors[i]26
+
+ current node26
+ALL NEIGHBORS: |25|, 27, 
+ neighbors[i]27
+
+ current node27
+ALL NEIGHBORS: |26|, 28, 
+ neighbors[i]28
+
+ current node28
+ALL NEIGHBORS: |27|, 29, 
+ neighbors[i]29
+
+ current node29
+ALL NEIGHBORS: |28|, 30, 
+ neighbors[i]30
+
+ current node30
+ALL NEIGHBORS: |29|, 31, 
+ neighbors[i]31
+
+ current node31
+ALL NEIGHBORS: |30|, 32, 
+ neighbors[i]32
+
+ current node32
+ALL NEIGHBORS: |31|, 33, 
+ neighbors[i]33
+
+ current node33
+ALL NEIGHBORS: |32|, 34, 
+ neighbors[i]34
+
+ current node34
+ALL NEIGHBORS: |33|, 35, 
+ neighbors[i]35
+
+ current node35
+ALL NEIGHBORS: |34|, 36, 
+ neighbors[i]36
+
+ current node36
+ALL NEIGHBORS: |35|, 56, 
+ neighbors[i]56
+
+ current node56
+ALL NEIGHBORS: |36|, 76, 57, 
+ neighbors[i]76
+
+ current node76
+ALL NEIGHBORS: |56|, 77, 96, 
+ neighbors[i]77
+
+ current node77
+ALL NEIGHBORS: 57, |76|, 78, 
+ neighbors[i]57
+
+ current node57
+ALL NEIGHBORS: |56|, 58, |77|, 
+ neighbors[i]58
+
+ current node58
+ALL NEIGHBORS: 38, 78, |57|, 59, 
+ neighbors[i]38
+
+ current node38
+ALL NEIGHBORS: |58|, 
+ neighbors[i]78
+
+ current node78
+ALL NEIGHBORS: |58|, |77|, 79, 
+ neighbors[i]79
+
+ current node79
+ALL NEIGHBORS: 59, |78|, 
+ neighbors[i]59
+
+ current node59
+ALL NEIGHBORS: |58|, |79|, 
+ neighbors[i]96
+
+ current node96
+ALL NEIGHBORS: |76|, 95, 
+ neighbors[i]95
+
+ current node95
+ALL NEIGHBORS: 94, |96|, 
+ neighbors[i]94
+
+ current node94
+ALL NEIGHBORS: 93, |95|, 
+ neighbors[i]93
+
+ current node93
+ALL NEIGHBORS: 92, |94|, 
+ neighbors[i]92
+
+ current node92
+ALL NEIGHBORS: 91, |93|, 
+ neighbors[i]91
+
+ current node91
+ALL NEIGHBORS: 90, |92|, 
+ neighbors[i]90
+
+ current node90
+ALL NEIGHBORS: 89, |91|, 
+ neighbors[i]89
+
+ current node89
+ALL NEIGHBORS: 88, |90|, 
+ neighbors[i]88
+
+ current node88
+ALL NEIGHBORS: 87, |89|, 
+ neighbors[i]87
+
+ current node87
+ALL NEIGHBORS: 86, |88|, 
+ neighbors[i]86
+
+ current node86
+ALL NEIGHBORS: 85, |87|, 
+ neighbors[i]85
+
+ current node85
+ALL NEIGHBORS: 84, |86|, 
+ neighbors[i]84
+
+ current node84
+ALL NEIGHBORS: 83, |85|, 
+ neighbors[i]83
+
+ current node83
+ALL NEIGHBORS: 82, |84|, 
+ neighbors[i]82
+
+ current node82
+ALL NEIGHBORS: 102, |83|, 
+ neighbors[i]102
+
+ current node102
+ALL NEIGHBORS: |82|, 101, 
+ neighbors[i]101
+
+ current node101
+ALL NEIGHBORS: 121, 100, |102|, 
+ neighbors[i]121
+
+ current node121
+ALL NEIGHBORS: |101|, 120, 141, 
+ neighbors[i]120
+
+ current node120
+ALL NEIGHBORS: 100, |121|, 
+ neighbors[i]100
+
+ current node100
+ALL NEIGHBORS: |101|, |120|, 
+ neighbors[i]141
+
+ current node141
+ALL NEIGHBORS: |121|, 142, 
+ neighbors[i]142
+
+ current node142
+ALL NEIGHBORS: |141|, 143, 
+ neighbors[i]143
+
+ current node143
+ALL NEIGHBORS: |142|, 144, 
+ neighbors[i]144
+
+ current node144
+ALL NEIGHBORS: |143|, 145, 
+ neighbors[i]145
+
+ current node145
+ALL NEIGHBORS: |144|, 146, 
+ neighbors[i]146
+
+ current node146
+ALL NEIGHBORS: |145|, 147, 
+ neighbors[i]147
+
+ current node147
+ALL NEIGHBORS: |146|, 148, 
+ neighbors[i]148
+
+ current node148
+ALL NEIGHBORS: |147|, 149, 
+ neighbors[i]149
+
+ current node149
+ALL NEIGHBORS: |148|, 150, 
+ neighbors[i]150
+
+ current node150
+ALL NEIGHBORS: |149|, 151, 
+ neighbors[i]151
+
+ current node151
+ALL NEIGHBORS: |150|, 152, 
+ neighbors[i]152
+
+ current node152
+ALL NEIGHBORS: |151|, 153, 
+ neighbors[i]153
+
+ current node153
+ALL NEIGHBORS: |152|, 154, 
+ neighbors[i]154
+
+ current node154
+ALL NEIGHBORS: |153|, 155, 
+ neighbors[i]155
+
+ current node155
+ALL NEIGHBORS: |154|, 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ current sccNumber2
+ current node97
+ALL NEIGHBORS: 98, 117, 
+ neighbors[i]98
+
+ current node98
+ALL NEIGHBORS: 118, |97|, 99, 
+ neighbors[i]118
+
+ current node118
+ALL NEIGHBORS: |98|, 117, 119, 138, 
+ neighbors[i]117
+
+ current node117
+ALL NEIGHBORS: |97|, 137, 116, |118|, 
+ neighbors[i]137
+
+ current node137
+ALL NEIGHBORS: |117|, 136, 138, 157, 
+ neighbors[i]136
+
+ current node136
+ALL NEIGHBORS: 116, 156, 135, |137|, 
+ neighbors[i]116
+
+ current node116
+ALL NEIGHBORS: 115, |117|, |136|, 
+ neighbors[i]115
+
+ current node115
+ALL NEIGHBORS: 135, 114, |116|, 
+ neighbors[i]135
+
+ current node135
+ALL NEIGHBORS: |115|, 134, |136|, 
+ neighbors[i]134
+
+ current node134
+ALL NEIGHBORS: 114, 133, |135|, 
+ neighbors[i]114
+
+ current node114
+ALL NEIGHBORS: 113, |115|, |134|, 
+ neighbors[i]113
+
+ current node113
+ALL NEIGHBORS: 133, 112, |114|, 
+ neighbors[i]133
+
+ current node133
+ALL NEIGHBORS: |113|, 132, |134|, 
+ neighbors[i]132
+
+ current node132
+ALL NEIGHBORS: 112, 131, |133|, 
+ neighbors[i]112
+
+ current node112
+ALL NEIGHBORS: 111, |113|, |132|, 
+ neighbors[i]111
+
+ current node111
+ALL NEIGHBORS: 131, 110, |112|, 
+ neighbors[i]131
+
+ current node131
+ALL NEIGHBORS: |111|, 130, |132|, 
+ neighbors[i]130
+
+ current node130
+ALL NEIGHBORS: 110, 129, |131|, 
+ neighbors[i]110
+
+ current node110
+ALL NEIGHBORS: 109, |111|, |130|, 
+ neighbors[i]109
+
+ current node109
+ALL NEIGHBORS: 129, 108, |110|, 
+ neighbors[i]129
+
+ current node129
+ALL NEIGHBORS: |109|, 128, |130|, 
+ neighbors[i]128
+
+ current node128
+ALL NEIGHBORS: 108, 127, |129|, 
+ neighbors[i]108
+
+ current node108
+ALL NEIGHBORS: 107, |109|, |128|, 
+ neighbors[i]107
+
+ current node107
+ALL NEIGHBORS: 127, 106, |108|, 
+ neighbors[i]127
+
+ current node127
+ALL NEIGHBORS: |107|, 126, |128|, 
+ neighbors[i]126
+
+ current node126
+ALL NEIGHBORS: 106, 125, |127|, 
+ neighbors[i]106
+
+ current node106
+ALL NEIGHBORS: 105, |107|, |126|, 
+ neighbors[i]105
+
+ current node105
+ALL NEIGHBORS: 125, 104, |106|, 
+ neighbors[i]125
+
+ current node125
+ALL NEIGHBORS: |105|, 124, |126|, 
+ neighbors[i]124
+
+ current node124
+ALL NEIGHBORS: 104, 123, |125|, 
+ neighbors[i]104
+
+ current node104
+ALL NEIGHBORS: 103, |105|, |124|, 
+ neighbors[i]103
+
+ current node103
+ALL NEIGHBORS: 123, |104|, 
+ neighbors[i]123
+
+ current node123
+ALL NEIGHBORS: |103|, 122, |124|, 
+ neighbors[i]122
+
+ current node122
+ALL NEIGHBORS: |123|, 
+ neighbors[i]156
+
+ current node156
+ALL NEIGHBORS: |136|, 157, 176, 
+ neighbors[i]157
+
+ current node157
+ALL NEIGHBORS: |137|, 177, |156|, 158, 
+ neighbors[i]177
+
+ current node177
+ALL NEIGHBORS: |157|, 176, 178, 197, 
+ neighbors[i]176
+
+ current node176
+ALL NEIGHBORS: |156|, 196, 175, |177|, 
+ neighbors[i]196
+
+ current node196
+ALL NEIGHBORS: |176|, 195, 197, 
+ neighbors[i]195
+
+ current node195
+ALL NEIGHBORS: 175, 194, |196|, 
+ neighbors[i]175
+
+ current node175
+ALL NEIGHBORS: 174, |176|, |195|, 
+ neighbors[i]174
+
+ current node174
+ALL NEIGHBORS: 194, 173, |175|, 
+ neighbors[i]194
+
+ current node194
+ALL NEIGHBORS: |174|, 193, |195|, 
+ neighbors[i]193
+
+ current node193
+ALL NEIGHBORS: 173, 192, |194|, 
+ neighbors[i]173
+
+ current node173
+ALL NEIGHBORS: 172, |174|, |193|, 
+ neighbors[i]172
+
+ current node172
+ALL NEIGHBORS: 192, 171, |173|, 
+ neighbors[i]192
+
+ current node192
+ALL NEIGHBORS: |172|, 191, |193|, 
+ neighbors[i]191
+
+ current node191
+ALL NEIGHBORS: 171, 190, |192|, 
+ neighbors[i]171
+
+ current node171
+ALL NEIGHBORS: 170, |172|, |191|, 
+ neighbors[i]170
+
+ current node170
+ALL NEIGHBORS: 190, 169, |171|, 
+ neighbors[i]190
+
+ current node190
+ALL NEIGHBORS: |170|, 189, |191|, 
+ neighbors[i]189
+
+ current node189
+ALL NEIGHBORS: 169, 188, |190|, 
+ neighbors[i]169
+
+ current node169
+ALL NEIGHBORS: 168, |170|, |189|, 
+ neighbors[i]168
+
+ current node168
+ALL NEIGHBORS: 188, 167, |169|, 
+ neighbors[i]188
+
+ current node188
+ALL NEIGHBORS: |168|, 187, |189|, 
+ neighbors[i]187
+
+ current node187
+ALL NEIGHBORS: 167, 186, |188|, 
+ neighbors[i]167
+
+ current node167
+ALL NEIGHBORS: 166, |168|, |187|, 
+ neighbors[i]166
+
+ current node166
+ALL NEIGHBORS: 186, 165, |167|, 
+ neighbors[i]186
+
+ current node186
+ALL NEIGHBORS: |166|, 185, |187|, 
+ neighbors[i]185
+
+ current node185
+ALL NEIGHBORS: 165, 184, |186|, 
+ neighbors[i]165
+
+ current node165
+ALL NEIGHBORS: 164, |166|, |185|, 
+ neighbors[i]164
+
+ current node164
+ALL NEIGHBORS: 184, 163, |165|, 
+ neighbors[i]184
+
+ current node184
+ALL NEIGHBORS: |164|, 183, |185|, 
+ neighbors[i]183
+
+ current node183
+ALL NEIGHBORS: 163, 182, |184|, 
+ neighbors[i]163
+
+ current node163
+ALL NEIGHBORS: 162, |164|, |183|, 
+ neighbors[i]162
+
+ current node162
+ALL NEIGHBORS: 182, 161, |163|, 
+ neighbors[i]182
+
+ current node182
+ALL NEIGHBORS: |162|, 181, |183|, 
+ neighbors[i]181
+
+ current node181
+ALL NEIGHBORS: 161, 180, |182|, 
+ neighbors[i]161
+
+ current node161
+ALL NEIGHBORS: 160, |162|, |181|, 
+ neighbors[i]160
+
+ current node160
+ALL NEIGHBORS: 180, 140, |161|, 
+ neighbors[i]180
+
+ current node180
+ALL NEIGHBORS: |160|, |181|, 
+ neighbors[i]140
+
+ current node140
+ALL NEIGHBORS: |160|, 
+ neighbors[i]197
+
+ current node197
+ALL NEIGHBORS: |177|, |196|, 198, 
+ neighbors[i]198
+
+ current node198
+ALL NEIGHBORS: 178, |197|, 199, 
+ neighbors[i]178
+
+ current node178
+ALL NEIGHBORS: 158, |198|, |177|, 179, 
+ neighbors[i]158
+
+ current node158
+ALL NEIGHBORS: 138, |157|, 159, |178|, 
+ neighbors[i]138
+
+ current node138
+ALL NEIGHBORS: |118|, |158|, |137|, 139, 
+ neighbors[i]139
+
+ current node139
+ALL NEIGHBORS: 119, |138|, 159, 
+ neighbors[i]119
+
+ current node119
+ALL NEIGHBORS: 99, |118|, |139|, 
+ neighbors[i]99
+
+ current node99
+ALL NEIGHBORS: |98|, |119|, 
+ neighbors[i]159
+
+ current node159
+ALL NEIGHBORS: |139|, |158|, 179, 
+ neighbors[i]179
+
+ current node179
+ALL NEIGHBORS: |159|, |178|, 199, 
+ neighbors[i]199
+
+ current node199
+ALL NEIGHBORS: |179|, |198|, 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+0: 0, 20, 21, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 39, 37, 41, 40, 60, 61, 81, 80, 62, 42, 43, 44, 64, 63, 65, 45, 46, 66, 67, 47, 48, 68, 69, 49, 50, 70, 71, 51, 52, 72, 73, 53, 54, 74, 75, 55, 
+1: 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 56, 76, 77, 57, 58, 38, 78, 79, 59, 96, 95, 94, 93, 92, 91, 90, 89, 88, 87, 86, 85, 84, 83, 82, 102, 101, 121, 120, 100, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 
+2: 97, 98, 118, 117, 137, 136, 116, 115, 135, 134, 114, 113, 133, 132, 112, 111, 131, 130, 110, 109, 129, 128, 108, 107, 127, 126, 106, 105, 125, 124, 104, 103, 123, 122, 156, 157, 177, 176, 196, 195, 175, 174, 194, 193, 173, 172, 192, 191, 171, 170, 190, 189, 169, 168, 188, 187, 167, 166, 186, 185, 165, 164, 184, 183, 163, 162, 182, 181, 161, 160, 180, 140, 197, 198, 178, 158, 138, 139, 119, 99, 159, 179, 199, 
